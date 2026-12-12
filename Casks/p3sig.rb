@@ -1,13 +1,13 @@
 cask "p3sig" do
-  version "0.7.0"
+  version "0.7.1"
 
   on_arm do
-    sha256 "41bbd4783645d02108b16d4bdcd90a30b669d5be4ba75342ddf78973e5511d6a"
-    url "https://github.com/WaveNetworks/p3sig-keyserver/releases/download/v0.7.0/p3sig-darwin-arm64.zip"
+    sha256 "a68c134fdaef496cd4b1f0c25588486943eb523b3483175213e51d665f25a700"
+    url "https://github.com/WaveNetworks/p3sig-keyserver/releases/download/v0.7.1/p3sig-darwin-arm64.zip"
   end
   on_intel do
-    sha256 "47cf53d132b11028192369c52014876903575bf2e80e74fbe869d934098294aa"
-    url "https://github.com/WaveNetworks/p3sig-keyserver/releases/download/v0.7.0/p3sig-darwin-amd64.zip"
+    sha256 "decf2fdea61b9bb9b816985cf8542e168ab0d31b6b81b0c958c706b58229d5dc"
+    url "https://github.com/WaveNetworks/p3sig-keyserver/releases/download/v0.7.1/p3sig-darwin-amd64.zip"
   end
 
   name "p3sig"
